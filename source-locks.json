@@ -75,7 +75,7 @@
         "bumblebee"
       ],
       "repository": "https://github.com/Allura-Ecosystem/bumblebee.git",
-      "commit": "c54c2f3ead84fa3c1c5b2bd0f9d017ea5ad148bc",
+      "commit": "2496d88d8d7fd7c6f3bc96996c000ee04a5ccffd",
       "manifest": "package.json",
       "exporter": "package-files",
       "destination": "bumblebee",
@@ -84,8 +84,8 @@
       "marketplaceAlias": "bumblebee",
       "sourceManifestName": "bumblebee",
       "sourcePackageName": "bumblebee",
-      "packageVersion": "0.1.1",
-      "runtimeVersion": "0.1.1"
+      "packageVersion": "0.1.2",
+      "runtimeVersion": "0.1.2"
     }
   ]
 }

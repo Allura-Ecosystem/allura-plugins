@@ -32,8 +32,8 @@
       "name": "bumblebee",
       "source": "./bumblebee",
       "category": "Security",
-      "version": "0.1.1",
-      "description": "Supply-chain threat intelligence plugin: pinned Bumblebee scanner wrapped as a governed, policy-gated Allura agent tool for read-only package inventory and vulnerability exposure."
+      "version": "0.1.2",
+      "description": "Sakura Marginalia \u00b7 Read a Bumblebee report with Sakura\u2019s notes on what\u2019s current, what\u2019s missing, and which findings the server verified."
     },
     {
       "name": "prompt-optimization-bot",

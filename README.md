@@ -25,7 +25,7 @@ Start with **Allura Cowork** for coordination, then add a team or task skill. Fo
 | Plan work, get next steps, or hand off a task | [Allura Cowork](allura-cowork/README.md) | Claude, Codex |
 | Develop a brand, write copy, or produce visual assets | [Team Durham](team-durham/README.md) | Claude, Codex |
 | Design, build, or review software | [Team RAM Coding](team-ram-coding/README.md) | Claude, Codex |
-| Review software supply-chain evidence | [Bumblebee](bumblebee/README.md) | Claude, Codex |
+| Review software supply-chain evidence | [Sakura Marginalia](bumblebee/README.md) | Claude, Codex |
 | Use RAM and Durham in Hermes | [Native Hermes teams](https://github.com/Allura-Ecosystem/hermes-team-ram-durham) | Hermes |
 | Connect Hermes to scoped Allura memory | [Hermes Allura Brain](plugins/hermes-allura-brain/README.md) | Hermes |
 | Turn a rough request into a clear prompt | [Prompt Optimization Bot](plugins/prompt-optimization-bot/README.md) | Claude, Hermes |
@@ -45,7 +45,7 @@ Counts describe files in this repository, not agents currently installed or runn
 | Allura Cowork | 0.4.1 | 1 | 4 | 2 |
 | Team Durham | 0.4.5 | 7 | 22 | 77 |
 | Team RAM Coding | 0.6.3 | 10 | — | 10 |
-| Bumblebee | 0.1.1 | — | 1 | 1 |
+| Sakura Marginalia | 0.1.2 | — | 1 | 1 |
 | Hermes Allura Brain | 0.3.0 | — | 1 | — |
 | Prompt Optimization Bot | 0.33.2 | — | — | 1 |
 | CorpLawyer Bot | 0.9.0 | — | — | 6 |
@@ -54,7 +54,7 @@ Counts describe files in this repository, not agents currently installed or runn
 
 The external Hermes team plugin is version `1.3.1`: ten RAM roles, seven Durham roles, and the shared Cowork chat menu. It has its own source repository and installation process.
 
-Claude and Codex share four portable marketplace packages: Cowork, Durham, RAM, and Bumblebee. Claude also lists the three task skill packages for prompts, legal workflows, and app audits. The Hermes memory provider and Microsoft Cowork package use their own runtime contracts.
+Claude and Codex share four portable marketplace packages: Cowork, Durham, RAM, and Sakura Marginalia. Claude also lists the three task skill packages for prompts, legal workflows, and app audits. The Hermes memory provider and Microsoft Cowork package use their own runtime contracts.
 
 Team RAM uses the catalog alias `team-ram-coding`; its standalone Claude manifest retains `team-ram-harness`. Codex requires the manifest name to match the catalog alias. [Source locks](source-locks.json) record both identities. RAM exposes ten public skills; Durham retains its command definitions. Codex discovers workflows through skills.
 
@@ -184,7 +184,7 @@ The task uses workflows and tools available in the current runtime. Cowork and t
 |---|---|---|
 | Engineering harness | [Allura Team RAM](https://github.com/Allura-Ecosystem/allura-team-ram) | Generated `team-ram-coding/` export |
 | Brand harness | [Team Durham](https://github.com/Allura-Ecosystem/team-durham) | Generated `team-durham/` export |
-| Supply-chain evidence review | [Bumblebee](https://github.com/Allura-Ecosystem/bumblebee) | Generated `bumblebee/` export |
+| Supply-chain evidence review | [Sakura Marginalia](https://github.com/Allura-Ecosystem/bumblebee) | Generated `bumblebee/` export |
 | Mortgage evidence review | [Mortagate](https://github.com/Allura-Ecosystem/mortagate) | Generated `packages/mortagate-cowork/` export |
 | Native Hermes teams | [Hermes Team RAM + Durham](https://github.com/Allura-Ecosystem/hermes-team-ram-durham) | Link to a separate native plugin |
 | Governed memory | [Allura Memory](https://github.com/Allura-Ecosystem/Allura_Memory) | Linked service and Hermes provider integration |
