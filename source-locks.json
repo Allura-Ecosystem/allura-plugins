@@ -75,11 +75,11 @@
         "bumblebee"
       ],
       "repository": "https://github.com/Allura-Ecosystem/bumblebee.git",
-      "commit": "2496d88d8d7fd7c6f3bc96996c000ee04a5ccffd",
+      "commit": "3a01c2360deb22852acaa27c01fd17c5064eac51",
       "manifest": "package.json",
       "exporter": "package-files",
       "destination": "bumblebee",
-      "runtime": "claude-codex",
+      "runtime": "claude-codex-hermes",
       "marketplace": true,
       "marketplaceAlias": "bumblebee",
       "sourceManifestName": "bumblebee",

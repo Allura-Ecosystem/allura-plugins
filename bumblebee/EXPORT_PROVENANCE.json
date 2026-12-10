@@ -23,14 +23,20 @@
     {
       "kind": "file",
       "path": "README.md",
-      "sha256": "af964fd81ad80e51270fa38e5466bc65e594a960707ba859e3dbb3a0c63ff092",
-      "size": 6254
+      "sha256": "984ad8cf93cf00297c986c5b27788b90367149bcf6f05046f8ea5cafa363f683",
+      "size": 7113
     },
     {
       "kind": "file",
       "path": "SOURCE.json",
-      "sha256": "13da126099599c7ce7dc7223cb3e1b8812deb0a97c96f320e2af1586ebcb1e43",
+      "sha256": "e027ef84f6baf3c2149bd8695ba640209bbd210234c13957483dfb79c0c6fe19",
       "size": 199
+    },
+    {
+      "kind": "file",
+      "path": "__init__.py",
+      "sha256": "6e705c55a823e911cb8afb5e5c5498b8fcef10213ff219d6d486c40e2d1858df",
+      "size": 317
     },
     {
       "kind": "file",
@@ -101,26 +107,26 @@
     {
       "kind": "file",
       "path": "docs/security.md",
-      "sha256": "83869207f1ff89a3837e3a128d21268fd30f685f981ec25dba9fb1712465f4c9",
-      "size": 6515
+      "sha256": "d79962969f1384bf1a8947115d4bde9e2eabf7dc0e8d2d997ee571d80019dd24",
+      "size": 131
     },
     {
       "kind": "file",
       "path": "docs/state-model.md",
-      "sha256": "17226200fc56a04a90912c12cc2bd240039ddcc9042a61e552075ca6e3bc74c2",
-      "size": 4565
+      "sha256": "fade60d565ba7aa791d0016720cf9c9717aad14c959b7e2a9aefdb96b63b718e",
+      "size": 132
     },
     {
       "kind": "file",
       "path": "docs/transport.md",
-      "sha256": "1116a05bed8e563365cd163515cbb43b0a51def8d95f6e7bab8f349716046b97",
-      "size": 4899
+      "sha256": "261160e796636e6a208445651bb6e9d0451e9fde986f514690b844a756fe7f4b",
+      "size": 148
     },
     {
       "kind": "file",
       "path": "docs/upstream-pin.md",
-      "sha256": "5e3511e70f610c9ad3c76b01dc46c68bb6a7d7be71cfb73bddfb2b28628b3708",
-      "size": 3501
+      "sha256": "1d6a36807e0711cd4429f63e7b82a76668dcb72e9f399e9526149fe1cc95d654",
+      "size": 139
     },
     {
       "kind": "file",
@@ -131,17 +137,47 @@
     {
       "kind": "file",
       "path": "package.json",
-      "sha256": "d1a8d69c4aa497119eb0c2558db78c5a9508c415f2024d8fa0cae0f33a88f3c6",
-      "size": 388
+      "sha256": "f21daa0fc13d54d2b781d8cdf6e51cd8fb48b38bdc7e3cfe9acc02b7367996bf",
+      "size": 426
+    },
+    {
+      "kind": "file",
+      "path": "plugin.yaml",
+      "sha256": "4f7afaa9607e3d102c9236c98dfaad91f3956094ec4f7e68b26103cfbe4f3e17",
+      "size": 202
     },
     {
       "kind": "file",
       "path": "skills/bumblebee-review/SKILL.md",
-      "sha256": "1becd8166a591ed7a5b7db9f537aeee6b10363f5d84fb7175b02da6c72782891",
+      "sha256": "9aafe1f76513e1aff19e9b03d52eea8a16007a80494c95ebcdb6d41dcb089946",
       "size": 2844
+    },
+    {
+      "kind": "file",
+      "path": "skills/bumblebee-review/references/security.md",
+      "sha256": "83869207f1ff89a3837e3a128d21268fd30f685f981ec25dba9fb1712465f4c9",
+      "size": 6515
+    },
+    {
+      "kind": "file",
+      "path": "skills/bumblebee-review/references/state-model.md",
+      "sha256": "17226200fc56a04a90912c12cc2bd240039ddcc9042a61e552075ca6e3bc74c2",
+      "size": 4565
+    },
+    {
+      "kind": "file",
+      "path": "skills/bumblebee-review/references/transport.md",
+      "sha256": "1116a05bed8e563365cd163515cbb43b0a51def8d95f6e7bab8f349716046b97",
+      "size": 4899
+    },
+    {
+      "kind": "file",
+      "path": "skills/bumblebee-review/references/upstream-pin.md",
+      "sha256": "5e3511e70f610c9ad3c76b01dc46c68bb6a7d7be71cfb73bddfb2b28628b3708",
+      "size": 3501
     }
   ],
   "generated": true,
-  "sourceCommit": "2496d88d8d7fd7c6f3bc96996c000ee04a5ccffd",
+  "sourceCommit": "3a01c2360deb22852acaa27c01fd17c5064eac51",
   "sourceRepository": "https://github.com/Allura-Ecosystem/bumblebee.git"
 }

@@ -13,7 +13,7 @@ on a particular machine. Standalone sources own plugin content and versions;
 | `allura-cowork` | `allura-cowork` | 0.3.0 | Claude/Codex portable plugin |
 | `team-durham` | `team-durham` | 0.4.0 | Claude/Codex generated plugin |
 | `team-ram-coding` | `team-ram-harness` | 0.5.0 | Claude/Codex generated plugin |
-| `bumblebee` | `bumblebee` | 0.1.2 | Sakura Marginalia for Claude/Codex |
+| `bumblebee` | `bumblebee` | 0.1.2 | Sakura Marginalia for Claude, Codex and Hermes |
 
 The Claude marketplace is `allura-ecosystem`, declared by
 [`.claude-plugin/marketplace.json`](../.claude-plugin/marketplace.json). For example:
