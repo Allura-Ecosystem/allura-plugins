@@ -75,17 +75,17 @@
         "bumblebee"
       ],
       "repository": "https://github.com/Allura-Ecosystem/bumblebee.git",
-      "commit": "c54c2f3ead84fa3c1c5b2bd0f9d017ea5ad148bc",
+      "commit": "f9936d058db01324a497f3991c9766a9a593e007",
       "manifest": "package.json",
       "exporter": "package-files",
       "destination": "bumblebee",
-      "runtime": "claude-codex",
+      "runtime": "claude-codex-hermes",
       "marketplace": true,
       "marketplaceAlias": "bumblebee",
       "sourceManifestName": "bumblebee",
       "sourcePackageName": "bumblebee",
-      "packageVersion": "0.1.1",
-      "runtimeVersion": "0.1.1"
+      "packageVersion": "0.1.2",
+      "runtimeVersion": "0.1.2"
     }
   ]
 }

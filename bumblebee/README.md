@@ -1,16 +1,20 @@
-# Bumblebee
+# Sakura Marginalia
 
-Review software supply-chain evidence and explain what it does—and does not—establish about an endpoint.
+<img src="assets/sakura-marginalia.png" width="96" height="96" alt="A cream report page with a dark Siamese ear and a pink petal bookmark.">
 
-The installable plugin provides one read-only review skill and command. Give it an existing scan summary, inventory report, or exposure finding; it helps distinguish current inventory, stale data, incomplete evidence, and server-verified exposure. It uses the host's configured model and available tools.
+Read a Bumblebee report with Sakura’s notes on what’s current, what’s missing, and which findings the server verified.
 
-The scanner and Allura server integration are separate components. Installing this package does not install a scanner binary, start a scan, connect to a server, or enable ingestion.
+Sakura is a Siamese cat whose name means cherry blossom. Her petal marks the place in a report where you can check a finding. Give this Allura plugin an existing report from Perplexity’s Bumblebee scanner and a question. Sakura points to the relevant timestamp, package, or advisory and tells you where the evidence runs out.
 
 > **AI-Assisted Documentation** — this guide was prepared with AI assistance. Source code and current runtime evidence remain authoritative.
 
 ## Install and use
 
-In Claude Code:
+Sakura Marginalia 0.1.2 uses the install ID `bumblebee` on Claude Code, Codex, and Hermes.
+
+### Claude Code
+
+In Claude Code, add the Allura marketplace, install the plugin, then open the review command.
 
 ```text
 /plugin marketplace add Allura-Ecosystem/allura-plugins
@@ -18,11 +22,32 @@ In Claude Code:
 /bumblebee:bumblebee-review
 ```
 
-For Codex, use the [catalog installation guide](https://github.com/Allura-Ecosystem/allura-plugins#codex) and load the `bumblebee-review` skill through the available skill interface.
+### Codex
 
-Supply the evidence and a question, for example:
+```sh
+codex plugin marketplace add Allura-Ecosystem/allura-plugins
+codex plugin add bumblebee@allura-ecosystem
+```
 
-> Review this scan summary. Identify its scope and timestamp, explain any held or stale state, and say which vulnerability claims still need server evidence.
+Start a new chat and select the `bumblebee-review` skill, or ask Sakura Marginalia to review a report you provide.
+
+### Hermes
+
+Install the native plugin from the Allura catalog into your selected Hermes profile.
+
+```sh
+hermes plugins install "https://github.com/Allura-Ecosystem/allura-plugins.git#bumblebee" --enable
+```
+
+Ask Hermes to use `bumblebee:bumblebee-review` with your report. The plugin registers one read-only skill and bundles its four reference guides.
+
+### What to ask Sakura
+
+Try one of these prompts with your report.
+
+- Review this Bumblebee summary. What does it cover, and how current is the inventory?
+- This batch was held. What reason does the report give, and what can I still learn from it?
+- Trace this finding to its package, version, and advisory. What has the server verified, and what evidence is missing?
 
 The [review skill](skills/bumblebee-review/SKILL.md) returns findings, source references, reported status, uncertainty, and missing evidence. It can also use an existing authorized read-only connector. It does not install packages, mint credentials, ingest records, promote batches, or remediate endpoints.
 
@@ -102,7 +127,7 @@ Current server readiness, runtime installation, and endpoint state require evide
 
 - [Framework mapping](docs/framework-mapping.md)
 - [Architecture and data flow](docs/architecture.md)
-- [Transport and authentication](docs/transport.md)
-- [Upstream pin and schema](docs/upstream-pin.md)
-- [State and promotion](docs/state-model.md)
-- [Security and privacy](docs/security.md)
+- [Transport and authentication](skills/bumblebee-review/references/transport.md)
+- [Upstream pin and schema](skills/bumblebee-review/references/upstream-pin.md)
+- [State and promotion](skills/bumblebee-review/references/state-model.md)
+- [Security and privacy](skills/bumblebee-review/references/security.md)
