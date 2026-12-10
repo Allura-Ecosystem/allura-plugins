@@ -73,6 +73,7 @@ Add the marketplace and install the packages you want:
 /plugin install allura-cowork@allura-ecosystem
 /plugin install team-durham@allura-ecosystem
 /plugin install team-ram-coding@allura-ecosystem
+/plugin install bumblebee@allura-ecosystem
 ```
 
 Optional task packages:
@@ -90,13 +91,21 @@ For an existing installation, refresh the marketplace and update the packages yo
 /plugin update allura-cowork@allura-ecosystem
 /plugin update team-ram-coding@allura-ecosystem
 /plugin update team-durham@allura-ecosystem
+/plugin update bumblebee@allura-ecosystem
 ```
 
 Update optional packages the same way, then reload plugins or restart the session as supported by your Claude version. A source merge or marketplace refresh does not refresh every installed cache. The [Claude marketplace manifest](.claude-plugin/marketplace.json) lists available packages.
 
 ### Codex
 
-The [Codex marketplace manifest](.agents/plugins/marketplace.json) lists the four portable packages. Each has a `.codex-plugin/plugin.json` manifest. In a compatible Codex environment, clone this repository into your plugin source location, register the package through the supported local-plugin flow, then verify it is available after restart. Catalog membership alone does not establish loading in your session.
+The [Codex marketplace](.agents/plugins/marketplace.json) lists the four portable packages. To install Sakura Marginalia with the Codex CLI, run:
+
+```sh
+codex plugin marketplace add Allura-Ecosystem/allura-plugins
+codex plugin add bumblebee@allura-ecosystem
+```
+
+In a new chat, ask the `bumblebee-review` skill to review a report you supply.
 
 ### Hermes: Team RAM + Team Durham
 
@@ -112,7 +121,15 @@ Install the [native team plugin](https://github.com/Allura-Ecosystem/hermes-team
 
 These commands load role and workflow guidance, then route the task into the current conversation. The active agent uses the configured model and existing permissions. Loading a role does not itself execute the task or launch another agent.
 
-For read-only review of a Bumblebee report, install [Sakura Marginalia for Hermes](bumblebee/README.md#hermes) and load `bumblebee:bumblebee-review`.
+### Hermes for Sakura Marginalia
+
+Install the plugin in your selected Hermes profile:
+
+```sh
+hermes plugins install "https://github.com/Allura-Ecosystem/allura-plugins.git#bumblebee" --enable
+```
+
+Ask `bumblebee:bumblebee-review` which findings the supplied report supports and which still need evidence. See the [Sakura Marginalia review guide](bumblebee/README.md).
 
 The [Allura Brain provider](plugins/hermes-allura-brain/README.md) is installed and configured separately. [Prompt Bot](plugins/prompt-optimization-bot/README.md), [CorpLawyer](plugins/corplawyer-bot/README.md), and [App Audit](plugins/team-durham-app-audit/README.md) each document their native skill installation and use.
 

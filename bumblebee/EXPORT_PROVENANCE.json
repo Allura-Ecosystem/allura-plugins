@@ -5,8 +5,8 @@
     {
       "kind": "file",
       "path": ".claude-plugin/plugin.json",
-      "sha256": "610ea6a95634961b9b31dc6c05e8ef8b3fa5c6b2f0c3f65db5baa40a4e04c99b",
-      "size": 1440
+      "sha256": "5cb3eaa74168bf98eae77010deb7e79824a86b2b91a931ef1e016cd9301fddb7",
+      "size": 660
     },
     {
       "kind": "file",
@@ -23,13 +23,13 @@
     {
       "kind": "file",
       "path": "README.md",
-      "sha256": "984ad8cf93cf00297c986c5b27788b90367149bcf6f05046f8ea5cafa363f683",
-      "size": 7113
+      "sha256": "03f577eda51d75c1d630a0bcd8994bb35a79730421b08d10bc6560e8f3073f2c",
+      "size": 7116
     },
     {
       "kind": "file",
       "path": "SOURCE.json",
-      "sha256": "e027ef84f6baf3c2149bd8695ba640209bbd210234c13957483dfb79c0c6fe19",
+      "sha256": "38f87c614ff46ba69d616947366e36ec8874674242e215a7725d2231b0a993e9",
       "size": 199
     },
     {
@@ -41,8 +41,8 @@
     {
       "kind": "file",
       "path": "assets/sakura-marginalia.png",
-      "sha256": "435866bec728859ecdd74f299641a188dab335ac1a9ca9ae469eb56075acb421",
-      "size": 10226
+      "sha256": "18775c8eeb4f2170e6d6ffca017bb5be8b9af4dda5be3c9a311e99d95c2fa325",
+      "size": 21209
     },
     {
       "kind": "file",
@@ -178,6 +178,6 @@
     }
   ],
   "generated": true,
-  "sourceCommit": "3a01c2360deb22852acaa27c01fd17c5064eac51",
+  "sourceCommit": "f9936d058db01324a497f3991c9766a9a593e007",
   "sourceRepository": "https://github.com/Allura-Ecosystem/bumblebee.git"
 }

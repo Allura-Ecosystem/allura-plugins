@@ -75,7 +75,7 @@
         "bumblebee"
       ],
       "repository": "https://github.com/Allura-Ecosystem/bumblebee.git",
-      "commit": "3a01c2360deb22852acaa27c01fd17c5064eac51",
+      "commit": "f9936d058db01324a497f3991c9766a9a593e007",
       "manifest": "package.json",
       "exporter": "package-files",
       "destination": "bumblebee",
