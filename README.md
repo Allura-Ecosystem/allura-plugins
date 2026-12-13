@@ -25,7 +25,7 @@ Start with **Allura Cowork** for coordination, then add a team or task skill. Fo
 | Plan work, get next steps, or hand off a task | [Allura Cowork](allura-cowork/README.md) | Claude, Codex |
 | Develop a brand, write copy, or produce visual assets | [Team Durham](team-durham/README.md) | Claude, Codex |
 | Design, build, or review software | [Team RAM Coding](team-ram-coding/README.md) | Claude, Codex |
-| Read Cloudflare code audits and Bumblebee inventory reports | [Sakura Marginalia](bumblebee/README.md) | Claude, Codex, Hermes |
+| Review Bumblebee scans and Cloudflare audits with plain-language next steps | [Sakura Marginalia](bumblebee/README.md) | Claude, Codex, Hermes |
 | Use RAM and Durham in Hermes | [Native Hermes teams](https://github.com/Allura-Ecosystem/hermes-team-ram-durham) | Hermes |
 | Connect Hermes to scoped Allura memory | [Hermes Allura Brain](plugins/hermes-allura-brain/README.md) | Hermes |
 | Turn a rough request into a clear prompt | [Prompt Optimization Bot](plugins/prompt-optimization-bot/README.md) | Claude, Hermes |
@@ -53,6 +53,8 @@ Counts describe files in this repository, not agents currently installed or runn
 | Mortagate Cowork | 0.2.1 | — | — | 4 |
 
 The external Hermes team plugin is version `1.3.1`: ten RAM roles, seven Durham roles, and the shared Cowork chat menu. It has its own source repository and installation process.
+
+Sakura Marginalia 0.2.1 checks the reading level of English reports and their action lists separately. Both must score at or below grade six. Use the [one-time setup](bumblebee/README.md#set-up-the-reading-check-once) if your host needs the local checker. [Try a Bumblebee review](bumblebee/README.md#review-a-bumblebee-report) with a saved scan summary.
 
 Claude and Codex share four portable marketplace packages: Cowork, Durham, RAM, and Sakura Marginalia. Claude also lists the three task skill packages for prompts, legal workflows, and app audits. The Hermes memory provider and Microsoft Cowork package use their own runtime contracts.
 
