@@ -25,7 +25,7 @@ Start with **Allura Cowork** for coordination, then add a team or task skill. Fo
 | Plan work, get next steps, or hand off a task | [Allura Cowork](allura-cowork/README.md) | Claude, Codex |
 | Develop a brand, write copy, or produce visual assets | [Team Durham](team-durham/README.md) | Claude, Codex |
 | Design, build, or review software | [Team RAM Coding](team-ram-coding/README.md) | Claude, Codex |
-| Review software supply-chain evidence | [Sakura Marginalia](bumblebee/README.md) | Claude, Codex, Hermes |
+| Read Cloudflare code audits and Bumblebee inventory reports | [Sakura Marginalia](bumblebee/README.md) | Claude, Codex, Hermes |
 | Use RAM and Durham in Hermes | [Native Hermes teams](https://github.com/Allura-Ecosystem/hermes-team-ram-durham) | Hermes |
 | Connect Hermes to scoped Allura memory | [Hermes Allura Brain](plugins/hermes-allura-brain/README.md) | Hermes |
 | Turn a rough request into a clear prompt | [Prompt Optimization Bot](plugins/prompt-optimization-bot/README.md) | Claude, Hermes |
@@ -45,7 +45,7 @@ Counts describe files in this repository, not agents currently installed or runn
 | Allura Cowork | 0.4.1 | 1 | 4 | 2 |
 | Team Durham | 0.4.5 | 7 | 22 | 77 |
 | Team RAM Coding | 0.6.3 | 10 | — | 10 |
-| Sakura Marginalia | 0.1.2 | — | 1 | 1 |
+| Sakura Marginalia | 0.2.0 | — | 1 | 1 |
 | Hermes Allura Brain | 0.3.0 | — | 1 | — |
 | Prompt Optimization Bot | 0.33.2 | — | — | 1 |
 | CorpLawyer Bot | 0.9.0 | — | — | 6 |
