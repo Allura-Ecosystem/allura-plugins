@@ -45,7 +45,7 @@ Counts describe files in this repository, not agents currently installed or runn
 | Allura Cowork | 0.4.1 | 1 | 4 | 2 |
 | Team Durham | 0.4.5 | 7 | 22 | 77 |
 | Team RAM Coding | 0.6.3 | 10 | — | 10 |
-| Sakura Marginalia | 0.2.0 | — | 1 | 1 |
+| Sakura Marginalia | 0.2.1 | — | 1 | 1 |
 | Hermes Allura Brain | 0.3.0 | — | 1 | — |
 | Prompt Optimization Bot | 0.33.2 | — | — | 1 |
 | CorpLawyer Bot | 0.9.0 | — | — | 6 |
