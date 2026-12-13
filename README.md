@@ -56,6 +56,8 @@ The external Hermes team plugin is version `1.3.1`: ten RAM roles, seven Durham 
 
 Sakura Marginalia 0.2.1 checks the reading level of English reports and their action lists separately. Both must score at or below grade six. Use the [one-time setup](bumblebee/README.md#set-up-the-reading-check-once) if your host needs the local checker. [Try a Bumblebee review](bumblebee/README.md#review-a-bumblebee-report) with a saved scan summary.
 
+Codex and Hermes completed live report reviews with 0.2.1. **Claude Code was compatibility tested only**, covering installation, skill discovery, and the local reading checker.
+
 Claude and Codex share four portable marketplace packages: Cowork, Durham, RAM, and Sakura Marginalia. Claude also lists the three task skill packages for prompts, legal workflows, and app audits. The Hermes memory provider and Microsoft Cowork package use their own runtime contracts.
 
 Team RAM uses the catalog alias `team-ram-coding`; its standalone Claude manifest retains `team-ram-harness`. Codex requires the manifest name to match the catalog alias. [Source locks](source-locks.json) record both identities. RAM exposes ten public skills; Durham retains its command definitions. Codex discovers workflows through skills.

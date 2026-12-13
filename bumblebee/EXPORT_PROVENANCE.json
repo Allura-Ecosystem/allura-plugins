@@ -23,13 +23,13 @@
     {
       "kind": "file",
       "path": "README.md",
-      "sha256": "5716a4ba0df2d53daf2124a69a11fc98bd4393015742ca00b89357c8a16df256",
-      "size": 9999
+      "sha256": "272996e9e15a11b88243dfefc072b93f673a41434d122f2cd83772d5b6c9cf71",
+      "size": 10252
     },
     {
       "kind": "file",
       "path": "SOURCE.json",
-      "sha256": "98e0857ec1e2a1445386db76401e4ac8ab82af4305d205b4dc4b652a8efab8a7",
+      "sha256": "ea8f1c1341e5614a464185771e6d42fe38cec6498bc97d032cd73d0d71cfdc85",
       "size": 199
     },
     {
@@ -190,6 +190,6 @@
     }
   ],
   "generated": true,
-  "sourceCommit": "eba4a92c859d2f6649ea4a35a0f0dbbd92b33e09",
+  "sourceCommit": "4e1cfdec00fda55f9e600d63e2afa899b52f9547",
   "sourceRepository": "https://github.com/Allura-Ecosystem/bumblebee.git"
 }
