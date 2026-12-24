@@ -43,7 +43,7 @@ Counts describe files in this repository, not agents currently installed or runn
 | Plugin | Version | Agents | Commands | Skills |
 |---|:---:|---:|---:|---:|
 | Allura Cowork | 0.4.1 | 1 | 4 | 2 |
-| Team Durham | 0.5.0 | 7 | 22 | 84 |
+| Team Durham | 0.6.0 | 7 | 22 | 85 |
 | Team RAM Coding | 0.6.3 | 10 | — | 10 |
 | Sakura Marginalia | 0.2.1 | — | 1 | 1 |
 | Hermes Allura Brain | 0.3.0 | — | 1 | — |
@@ -52,7 +52,7 @@ Counts describe files in this repository, not agents currently installed or runn
 | Team Durham App Audit | 1.0.1 | — | — | 1 |
 | Mortagate Cowork | 0.2.1 | — | — | 4 |
 
-Team Durham 0.5.0 adds [seven marketing skills](team-durham/skills/team-durham/SKILL.md#marketing-foundations) covering customer research, offers, pricing, go-to-market planning, conversion reviews, interactive experiences and lead magnets.
+Team Durham 0.6.0 adds [hook and CTA preflight](team-durham/skills/hook-cta-preflight/SKILL.md) to its [marketing skills](team-durham/skills/team-durham/SKILL.md#marketing-foundations). Compare openings and calls to action, check delivery, and test draft messages privately before production.
 
 The external Hermes team plugin is version `1.3.1`: ten RAM roles, seven Durham roles, and the shared Cowork chat menu. It has its own source repository and installation process.
 

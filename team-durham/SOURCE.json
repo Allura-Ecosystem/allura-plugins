@@ -15,7 +15,7 @@
   "exportManifest": "export-manifest.json",
   "exportScript": "scripts/export_catalog.py",
   "name": "team-durham",
-  "revision": "bfa2723775069728abcd629dcf986ab5801d1c17",
+  "revision": "2e4a3c0269218e8c249e262c94d7beaf5146d6c2",
   "revisionMode": "injected-at-export",
   "roleCount": {
     "canonical": 7,

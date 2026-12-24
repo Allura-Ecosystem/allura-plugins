@@ -2,13 +2,13 @@
   "files": [
     {
       "path": ".claude-plugin/plugin.json",
-      "sha256": "824c99a04c871a9c2147898de5bcf5a8de5280cc5803df1233e7a3c819af1aeb",
-      "size": 2402
+      "sha256": "af63321b5e56bd51cd348c78fdaac85504a7caa566b2eb17d096fdf5fbfd80cf",
+      "size": 2424
     },
     {
       "path": ".codex-plugin/plugin.json",
-      "sha256": "1761a16033d9c28400f4457b74f4e89bb09c694cfe4220e35f9bfdfe3c0baeec",
-      "size": 1271
+      "sha256": "4deb457c5c0c026500867a0a3df11515953c1a673902a891cf1fff93dde805e0",
+      "size": 1331
     },
     {
       "path": "ARCHITECTURE.md",
@@ -17,8 +17,8 @@
     },
     {
       "path": "CHANGELOG.md",
-      "sha256": "e5ac709aa4a836bef5b8e5ab2f6ca90bfc45946d7b05f05637b9174b64050d78",
-      "size": 4083
+      "sha256": "bdd9c514a1fc65a2423cab45cf1e3fb78c903565bb1564fbd01fa3e254ac2763",
+      "size": 4453
     },
     {
       "path": "CONTRIBUTING.md",
@@ -32,8 +32,8 @@
     },
     {
       "path": "README.md",
-      "sha256": "6842c02af94e4d64f45d1e1ad1fcc3a027a41b84b7692515ec6200e5286afcdc",
-      "size": 8708
+      "sha256": "8db9b56d6dbdb1061f7b44a8a53540247be8051b8632d9216d33c377843f9016",
+      "size": 8876
     },
     {
       "path": "SECURITY.md",
@@ -42,7 +42,7 @@
     },
     {
       "path": "SOURCE.json",
-      "sha256": "1db6941d17678939d542abd121c76dec1261e190f9ec0fdc4ed3ce9dcaf56f8b",
+      "sha256": "0951d4dbc393b85770dfe9e2f7f5556d87e9b5786575dc4deb14779b239cd337",
       "size": 749
     },
     {
@@ -52,8 +52,8 @@
     },
     {
       "path": "agents/brand-orchestrator.md",
-      "sha256": "1a802ebbbd4aaca32d0b3d5a86d10d395d36afbfaeebee567c4065f2095a4bfb",
-      "size": 14474
+      "sha256": "2a596ce95715054316e2a42c363bf2860476adb62662c66bcdf964a3c3da98b3",
+      "size": 14655
     },
     {
       "path": "agents/brand-strategist.md",
@@ -62,8 +62,8 @@
     },
     {
       "path": "agents/copywriter.md",
-      "sha256": "f4579484be30ea0c05256e5de74c850b1dc365128fc74b945bec1352f708e7b9",
-      "size": 9494
+      "sha256": "5205d910fb63e77c734846344d31bec8b2cb97d8486eea5cc53b5642279e9646",
+      "size": 9680
     },
     {
       "path": "agents/data-analyst.md",
@@ -362,8 +362,8 @@
     },
     {
       "path": "evals/README.md",
-      "sha256": "02bc7c9e5e160724a1497c829ade133c81d092a0e4befcfd5713c7f2268c0dc0",
-      "size": 2099
+      "sha256": "7fa2b93ad71a4a1b3db4bb2d3add1900d9d207361493b4042da2cb2be208c9eb",
+      "size": 2175
     },
     {
       "path": "evals/adaptive-routing.json",
@@ -472,8 +472,8 @@
     },
     {
       "path": "evals/marketing-foundations-candidate.json",
-      "sha256": "c2769d46103dc9ad6bbb1d70a314684bd26c4e21c7070d42186e00665da54dbb",
-      "size": 5515
+      "sha256": "e9dd048c754963f07b8f6613d7944ea150c0ec19faddecd1b6ba932f53db6870",
+      "size": 6333
     },
     {
       "path": "export-manifest.json",
@@ -497,7 +497,7 @@
     },
     {
       "path": "package.json",
-      "sha256": "8a8ea2f6e9c6c0288e7a27c1b57c7b08ccce5717b110996955b725985b6903f1",
+      "sha256": "a17db513e7423819e39ac6da915d54fa35f553fab7303bfd57e3669c285ea26c",
       "size": 1185
     },
     {
@@ -1051,6 +1051,31 @@
       "size": 4319
     },
     {
+      "path": "skills/hook-cta-preflight/SKILL.md",
+      "sha256": "b60e41e66e4c0459535b6d81a749d0b529cbc34b026b770ebe35db9d425570d4",
+      "size": 10391
+    },
+    {
+      "path": "skills/hook-cta-preflight/example.json",
+      "sha256": "2bfb9076fcc3458bda80119e88f714ca8f0e8736e7230634004600a6f52a0f5b",
+      "size": 1014
+    },
+    {
+      "path": "skills/hook-cta-preflight/scripts/cards.py",
+      "sha256": "54a9e88fc462ff75d9352979e3ccc85fb2067ad9aeca568428db0eef22c7c6ce",
+      "size": 4229
+    },
+    {
+      "path": "skills/hook-cta-preflight/scripts/decision.py",
+      "sha256": "a8523c14626ebd041a9ac412576a8580614de903686f7435fd1875af7a06ad55",
+      "size": 2721
+    },
+    {
+      "path": "skills/hook-cta-preflight/scripts/preflight.py",
+      "sha256": "b8877f98d4af8742045d5483cf31e64e424953ac0e232c6cf18048d3518fec61",
+      "size": 3995
+    },
+    {
       "path": "skills/impeccable/SKILL.md",
       "sha256": "3fc1b6e05575471f5c2c80f0db9fb129e029898868d8362d97bfe7f87b366989",
       "size": 12953
@@ -1332,8 +1357,8 @@
     },
     {
       "path": "skills/marketing-strategy/SKILL.md",
-      "sha256": "096d87990ff2c9773f180c905d8d53e6ba7b4b3fce90c71073be5a7449916182",
-      "size": 2533
+      "sha256": "c3ae42069d1efc31344d9553c705327f176e445ef7ecd33144b79c2cec11e673",
+      "size": 2684
     },
     {
       "path": "skills/mcp-docker/SKILL.md",
@@ -1577,8 +1602,8 @@
     },
     {
       "path": "skills/team-durham/SKILL.md",
-      "sha256": "5822ab4af7e627ed1327ee0f586256c621fd64dc33b39177db130ee6d7cd3e55",
-      "size": 9045
+      "sha256": "932babb38dbfab3c2c2de4ec0cea6d04ba0fc5da7fdbf8a5b518e758c4ea2cb8",
+      "size": 9548
     },
     {
       "path": "skills/team-durham-agent-router/SKILL.md",
@@ -1605,5 +1630,5 @@
   "schemaVersion": 1,
   "sourceDirty": false,
   "sourceRepository": "https://github.com/Allura-Ecosystem/team-durham",
-  "sourceRevision": "bfa2723775069728abcd629dcf986ab5801d1c17"
+  "sourceRevision": "2e4a3c0269218e8c249e262c94d7beaf5146d6c2"
 }
