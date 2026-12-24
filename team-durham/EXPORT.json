@@ -2,13 +2,13 @@
   "files": [
     {
       "path": ".claude-plugin/plugin.json",
-      "sha256": "39f48e3f52b32d6a2491ae6e33b228c11d66354daa340cb0f26f155874d4855b",
-      "size": 2304
+      "sha256": "824c99a04c871a9c2147898de5bcf5a8de5280cc5803df1233e7a3c819af1aeb",
+      "size": 2402
     },
     {
       "path": ".codex-plugin/plugin.json",
-      "sha256": "94e0fad44e86e6ccdbb712e321ef3f6fd52e8e7f8c0107fddecd0cf8efbed157",
-      "size": 1173
+      "sha256": "1761a16033d9c28400f4457b74f4e89bb09c694cfe4220e35f9bfdfe3c0baeec",
+      "size": 1271
     },
     {
       "path": "ARCHITECTURE.md",
@@ -17,8 +17,8 @@
     },
     {
       "path": "CHANGELOG.md",
-      "sha256": "8d28eee04a898716dd4a0e221c4dc5f7a28150012b9b8cceb1592342a331b4d3",
-      "size": 2912
+      "sha256": "e5ac709aa4a836bef5b8e5ab2f6ca90bfc45946d7b05f05637b9174b64050d78",
+      "size": 4083
     },
     {
       "path": "CONTRIBUTING.md",
@@ -32,8 +32,8 @@
     },
     {
       "path": "README.md",
-      "sha256": "6b4fb7bf4872d370db84951eb140b9452f450cea2137bf8344a079649cc23fc4",
-      "size": 8217
+      "sha256": "6842c02af94e4d64f45d1e1ad1fcc3a027a41b84b7692515ec6200e5286afcdc",
+      "size": 8708
     },
     {
       "path": "SECURITY.md",
@@ -42,7 +42,7 @@
     },
     {
       "path": "SOURCE.json",
-      "sha256": "9289fbc0fbba3f2a48d6e6bd4498e727ae13d856baf87a74e51733bc2a55f55e",
+      "sha256": "1db6941d17678939d542abd121c76dec1261e190f9ec0fdc4ed3ce9dcaf56f8b",
       "size": 749
     },
     {
@@ -52,8 +52,8 @@
     },
     {
       "path": "agents/brand-orchestrator.md",
-      "sha256": "40bee2b3b0fe031248860fd671ca8e8e33102f44799406b612965c087587524d",
-      "size": 9897
+      "sha256": "1a802ebbbd4aaca32d0b3d5a86d10d395d36afbfaeebee567c4065f2095a4bfb",
+      "size": 14474
     },
     {
       "path": "agents/brand-strategist.md",
@@ -67,13 +67,13 @@
     },
     {
       "path": "agents/data-analyst.md",
-      "sha256": "d7428d993c8ce3bbf664f0601183973c04d95038da33d2df6811d54faa1b17b7",
-      "size": 10305
+      "sha256": "50d7c6a27ba92200f3c2c96dc02ae81692ce0c4d6e8cc70ce58fb9f8a9cb18ab",
+      "size": 10458
     },
     {
       "path": "agents/qa-reviewer.md",
-      "sha256": "cefceca4bf5e76ccb5f292eacb3c965a0ce7460f987b208b3199b0198920466b",
-      "size": 6176
+      "sha256": "7802fd7d3fef996489d7d1fc96cc071a268f15fc4ce5a28f9590246e3efab64c",
+      "size": 6954
     },
     {
       "path": "agents/visual-director.md",
@@ -212,8 +212,8 @@
     },
     {
       "path": "commands/quick-commands.md",
-      "sha256": "57d679551b7644b4c9031f67cd318d50590dae2643c01dcba6da667062a64429",
-      "size": 6242
+      "sha256": "8cd1ad8cb4a1e8844bece305622747275c2442fa1d71835407e1bd13edb75772",
+      "size": 7541
     },
     {
       "path": "commands/ralph.md",
@@ -269,6 +269,11 @@
       "path": "contracts/context-packet.schema.json",
       "sha256": "2ced71d503ba9f04aba64b6a4dd28bf7e492842ec5cf3cc04374153d9986884c",
       "size": 3523
+    },
+    {
+      "path": "contracts/marketing-foundations.md",
+      "sha256": "cfd010d1ee337770ad8904c4e5b7ee237491222b949f5f05ba90f2a17a9efa42",
+      "size": 3548
     },
     {
       "path": "docs/AGENTS.md",
@@ -357,8 +362,8 @@
     },
     {
       "path": "evals/README.md",
-      "sha256": "b6c06ba9f8219f58901fad8e6f84b5511532938683be2bf0b4fb79ec0bda31e8",
-      "size": 1657
+      "sha256": "02bc7c9e5e160724a1497c829ade133c81d092a0e4befcfd5713c7f2268c0dc0",
+      "size": 2099
     },
     {
       "path": "evals/adaptive-routing.json",
@@ -466,6 +471,11 @@
       "size": 1028
     },
     {
+      "path": "evals/marketing-foundations-candidate.json",
+      "sha256": "c2769d46103dc9ad6bbb1d70a314684bd26c4e21c7070d42186e00665da54dbb",
+      "size": 5515
+    },
+    {
       "path": "export-manifest.json",
       "sha256": "d3a23f8c46c4a466d1270834a2b8b12dde04d86b69384e963999a96d38c14b64",
       "size": 898
@@ -477,8 +487,8 @@
     },
     {
       "path": "governance/adaptive-workflow.md",
-      "sha256": "4832545496c29271b9e690d7f53388eecb8104ffa272e35e61d25d915b99c86b",
-      "size": 5936
+      "sha256": "73ab5e5ee6681987aa070ce4be7db42f3ab688034d2accfdce77cbac4bbcfd81",
+      "size": 6396
     },
     {
       "path": "index.js",
@@ -487,7 +497,7 @@
     },
     {
       "path": "package.json",
-      "sha256": "523318e9dda03fe5a5357fb5fa701a2a200a41e8dff56dc53ceefb779d50eab4",
+      "sha256": "8a8ea2f6e9c6c0288e7a27c1b57c7b08ccce5717b110996955b725985b6903f1",
       "size": 1185
     },
     {
@@ -636,6 +646,11 @@
       "size": 3328
     },
     {
+      "path": "skills/conversion-optimization/SKILL.md",
+      "sha256": "eb3db16a727b63c793c2b11958b0a37155ea0f3b8f65ea45a4f798e3a65c910a",
+      "size": 2750
+    },
+    {
       "path": "skills/copy-pack-assembler/SKILL.md",
       "sha256": "05fe462f2e861ae0b21f06ee5ac9eea6454430ce1c7e0adbc78b3f2188725221",
       "size": 8414
@@ -644,6 +659,11 @@
       "path": "skills/cross-brand-portfolio/SKILL.md",
       "sha256": "6f8e6353eb2f85972ec839ad67a5c3020b6704c51339ccf996f09ce2d7de836b",
       "size": 3705
+    },
+    {
+      "path": "skills/customer-intelligence/SKILL.md",
+      "sha256": "daad34d011fb54b3fe389adde4f248f4aee9b4bc18bf89765c6190a618c5174d",
+      "size": 2385
     },
     {
       "path": "skills/design-tokens/SKILL.md",
@@ -1291,6 +1311,16 @@
       "size": 6125
     },
     {
+      "path": "skills/interactive-marketing/SKILL.md",
+      "sha256": "00aeac45f48751c709e2d841ff0e2df1a90edd7bdd694d2892006e80d3ea9d65",
+      "size": 2964
+    },
+    {
+      "path": "skills/lead-magnet-studio/SKILL.md",
+      "sha256": "5cd5d04a7f05f53e4f78ffeec04240a7921c6c4b25a9d6a503177311dad102b6",
+      "size": 2703
+    },
+    {
       "path": "skills/logo-direction-generator/SKILL.md",
       "sha256": "7730cf7317b57539fd5ea60ed3d4cbca47cda0c6ca8e002180b3a7a74071cca6",
       "size": 9948
@@ -1299,6 +1329,11 @@
       "path": "skills/logo-from-brand-guidelines/SKILL.md",
       "sha256": "b53ab1b16c8557511a8f66ed3035287b30d434be51fc93f2b09106b56592e0ee",
       "size": 3882
+    },
+    {
+      "path": "skills/marketing-strategy/SKILL.md",
+      "sha256": "096d87990ff2c9773f180c905d8d53e6ba7b4b3fce90c71073be5a7449916182",
+      "size": 2533
     },
     {
       "path": "skills/mcp-docker/SKILL.md",
@@ -1369,6 +1404,11 @@
       "path": "skills/notion-policy-reader/SKILL.md",
       "sha256": "11b12bedd8958c5ef6669e44df70beb956003fc7168787a82eea062db4c13d74",
       "size": 8950
+    },
+    {
+      "path": "skills/offer-architecture/SKILL.md",
+      "sha256": "ef1867c9ee0bf24d9d412a7e7a406dcb4cf8cd93249077364c6388c19518903c",
+      "size": 2094
     },
     {
       "path": "skills/omni-tool-compose/SKILL.md",
@@ -1456,6 +1496,16 @@
       "size": 2613
     },
     {
+      "path": "skills/pricing-strategy/SKILL.md",
+      "sha256": "47dcbe142ede43be699ee5a068cd221c3568510007f54ef3709680fbfcc8b11a",
+      "size": 2417
+    },
+    {
+      "path": "skills/pricing-strategy/scripts/floor.py",
+      "sha256": "709f906a466c36cddd568344dfb6e8b1d1299a928ec9c2d8a7ad85d15e659aa5",
+      "size": 1531
+    },
+    {
       "path": "skills/skill-creator/SKILL.md",
       "sha256": "8b4b5c8ead69cb90d82ff732ca90b684ea9a1f4035f8f57114779c00313e6182",
       "size": 2485
@@ -1487,8 +1537,8 @@
     },
     {
       "path": "skills/source-command-quick-commands/SKILL.md",
-      "sha256": "a860882dbdf0fc727836d98abf44919e3b28e1ccc4146a9faf3c10e8fd76b67a",
-      "size": 6312
+      "sha256": "b3f7d6895de78294c659d2cd442636c22324ee4f7575d755982d4bd1e2880313",
+      "size": 7611
     },
     {
       "path": "skills/source-command-start-session/SKILL.md",
@@ -1527,13 +1577,13 @@
     },
     {
       "path": "skills/team-durham/SKILL.md",
-      "sha256": "e281d09f7e6fe4d6f6f5ff29b8632c65126f9746c045621a6d957af4354f3ba7",
-      "size": 6494
+      "sha256": "5822ab4af7e627ed1327ee0f586256c621fd64dc33b39177db130ee6d7cd3e55",
+      "size": 9045
     },
     {
       "path": "skills/team-durham-agent-router/SKILL.md",
-      "sha256": "6c005d1429e69845a96a06caf00c0b714fdf35d161ae08da719fdcbcb29ef0f4",
-      "size": 4185
+      "sha256": "66a9523078f52a50089f4ea4562f54ffdc85af16ae5c3f1bf47a83b8494ff47a",
+      "size": 4557
     },
     {
       "path": "skills/team-durham-bmad/SKILL.md",
@@ -1555,5 +1605,5 @@
   "schemaVersion": 1,
   "sourceDirty": false,
   "sourceRepository": "https://github.com/Allura-Ecosystem/team-durham",
-  "sourceRevision": "ec023741721a9e1a164f4d4a969e9cb892af2501"
+  "sourceRevision": "bfa2723775069728abcd629dcf986ab5801d1c17"
 }

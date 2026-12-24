@@ -23,7 +23,7 @@ Start with **Allura Cowork** for coordination, then add a team or task skill. Fo
 | You want to… | Choose | Runtime |
 |---|---|---|
 | Plan work, get next steps, or hand off a task | [Allura Cowork](allura-cowork/README.md) | Claude, Codex |
-| Develop a brand, write copy, or produce visual assets | [Team Durham](team-durham/README.md) | Claude, Codex |
+| Develop a brand, plan offers and pricing, or review conversions | [Team Durham](team-durham/README.md) | Claude, Codex |
 | Design, build, or review software | [Team RAM Coding](team-ram-coding/README.md) | Claude, Codex |
 | Review Bumblebee scans and Cloudflare audits with plain-language next steps | [Sakura Marginalia](bumblebee/README.md) | Claude, Codex, Hermes |
 | Use RAM and Durham in Hermes | [Native Hermes teams](https://github.com/Allura-Ecosystem/hermes-team-ram-durham) | Hermes |
@@ -43,7 +43,7 @@ Counts describe files in this repository, not agents currently installed or runn
 | Plugin | Version | Agents | Commands | Skills |
 |---|:---:|---:|---:|---:|
 | Allura Cowork | 0.4.1 | 1 | 4 | 2 |
-| Team Durham | 0.4.5 | 7 | 22 | 77 |
+| Team Durham | 0.5.0 | 7 | 22 | 84 |
 | Team RAM Coding | 0.6.3 | 10 | — | 10 |
 | Sakura Marginalia | 0.2.1 | — | 1 | 1 |
 | Hermes Allura Brain | 0.3.0 | — | 1 | — |
@@ -51,6 +51,8 @@ Counts describe files in this repository, not agents currently installed or runn
 | CorpLawyer Bot | 0.9.0 | — | — | 6 |
 | Team Durham App Audit | 1.0.1 | — | — | 1 |
 | Mortagate Cowork | 0.2.1 | — | — | 4 |
+
+Team Durham 0.5.0 adds [seven marketing skills](team-durham/skills/team-durham/SKILL.md#marketing-foundations) covering customer research, offers, pricing, go-to-market planning, conversion reviews, interactive experiences and lead magnets.
 
 The external Hermes team plugin is version `1.3.1`: ten RAM roles, seven Durham roles, and the shared Cowork chat menu. It has its own source repository and installation process.
 
@@ -186,7 +188,7 @@ For example: “Use Team Durham to review this README. Make the first step clear
 |---|---|---|
 | Your runtime | Supplies the configured model, tools, and permissions | Runs the installed workflow |
 | Allura Cowork | Coordinates work and handoffs | Routes the task to relevant workflows |
-| Team Durham | Handles brand strategy, copy, and visual production | Uses the active task's context and available tools |
+| Team Durham | Handles brand strategy, marketing, copy and visual production | Uses the active task's context and available tools |
 | Team RAM | Handles software planning, implementation, and review | Uses the active task's context and available tools |
 | Allura Brain | Provides scoped memory | Optional authenticated connection |
 
