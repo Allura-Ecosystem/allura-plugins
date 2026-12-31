@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="533" viewBox="0 0 900 533" role="img" aria-labelledby="title desc" font-family="IBM Plex Sans, Arial, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<title id="title">Which team do you need?</title>
+<desc id="desc">Cowork coordinates, Durham creates brand materials and RAM builds software. Your runtime supplies tools and permissions. Allura Memory requires a separate authorized connection.</desc>
+<rect x="0" y="0" width="900" height="533" rx="0" fill="#F5F5F5" stroke="none" stroke-width="3"/>
+<rect x="40" y="35" width="35" height="6" rx="0" fill="#E85A3C" stroke="none" stroke-width="3"/>
+<text x="89" y="45" font-size="18" font-weight="700" fill="#395270" text-anchor="start" letter-spacing="2">ALLURA ECOSYSTEM</text>
+<text x="39" y="96" font-size="42" font-weight="700" fill="#1A2B4A" text-anchor="start" letter-spacing="-1">Which team do you need?</text>
+<g transform="translate(157 203) scale(.88)">
+<circle cx="0" cy="0" r="81" fill="#DCE9F3" stroke="none" stroke-width="3"/>
+<path d="M-44 43V-13Q-44 -28 -29 -28H35M-44 -3Q-44 12 -26 12H15" stroke="#1A2B4A" stroke-width="5" fill="none"/>
+<circle cx="-44" cy="43" r="11" fill="#E85A3C" stroke="#1A2B4A" stroke-width="3"/>
+<circle cx="42" cy="-28" r="11" fill="#FFFFFF" stroke="#1A2B4A" stroke-width="3"/>
+<circle cx="23" cy="12" r="11" fill="#5B8DB8" stroke="#1A2B4A" stroke-width="3"/>
+<path d="M-44 -8V-51" stroke="#1A2B4A" stroke-width="5" fill="none"/>
+<circle cx="-44" cy="-51" r="10" fill="#D6EEDA" stroke="#1A2B4A" stroke-width="3"/>
+</g>
+<text x="157" y="318" font-size="29" font-weight="700" fill="#1A2B4A" text-anchor="middle" letter-spacing="0">Allura Cowork</text>
+<text x="157" y="352" font-size="22" font-weight="400" fill="#395270" text-anchor="middle" letter-spacing="0">Plan the work and</text>
+<text x="157" y="381" font-size="22" font-weight="400" fill="#395270" text-anchor="middle" letter-spacing="0">coordinate handoffs.</text>
+<g transform="translate(450 203) scale(.88)">
+<circle cx="0" cy="0" r="81" fill="#F8DAD1" stroke="none" stroke-width="3"/>
+<g transform="rotate(-12 -40 44)">
+<rect x="-58" y="-54" width="89" height="105" rx="4" fill="#5B8DB8" stroke="#1A2B4A" stroke-width="3"/>
+</g>
+<rect x="-42" y="-55" width="89" height="112" rx="4" fill="#FFFFFF" stroke="#1A2B4A" stroke-width="3"/>
+<rect x="-30" y="-42" width="65" height="58" rx="0" fill="#1A2B4A" stroke="none" stroke-width="3"/>
+<circle cx="-7" cy="-13" r="18" fill="#E85A3C" stroke="none" stroke-width="3"/>
+<path d="M-7 5L12 -31 29 5Z" stroke="none" stroke-width="0" fill="#D6EEDA"/>
+<path d="M-28 29h50M-28 40h30" stroke="#1A2B4A" stroke-width="4" fill="none"/>
+<g transform="translate(46 46) rotate(25)">
+<rect x="-11" y="-65" width="22" height="76" rx="4" fill="#D6EEDA" stroke="#1A2B4A" stroke-width="3"/>
+<rect x="-11" y="-45" width="22" height="56" rx="4" fill="#5B8DB8" stroke="#1A2B4A" stroke-width="3"/>
+<rect x="-11" y="-24" width="22" height="35" rx="4" fill="#E85A3C" stroke="#1A2B4A" stroke-width="3"/>
+<circle cx="0" cy="0" r="4" fill="#FFFFFF" stroke="#1A2B4A" stroke-width="2"/>
+</g>
+
+</g>
+<text x="450" y="318" font-size="29" font-weight="700" fill="#1A2B4A" text-anchor="middle" letter-spacing="0">Team Durham</text>
+<text x="450" y="352" font-size="22" font-weight="400" fill="#395270" text-anchor="middle" letter-spacing="0">Develop a brand,</text>
+<text x="450" y="381" font-size="22" font-weight="400" fill="#395270" text-anchor="middle" letter-spacing="0">its voice and visuals.</text>
+<g transform="translate(743 203) scale(.88)">
+<circle cx="0" cy="0" r="81" fill="#D6EEDA" stroke="none" stroke-width="3"/>
+<rect x="-65" y="-49" width="130" height="98" rx="6" fill="#FFFFFF" stroke="#1A2B4A" stroke-width="3"/>
+<path d="M-65 -25h130" stroke="#1A2B4A" stroke-width="3" fill="none"/>
+<circle cx="-50" cy="-37" r="4" fill="#E85A3C" stroke="none" stroke-width="3"/>
+<circle cx="-36" cy="-37" r="4" fill="#5B8DB8" stroke="none" stroke-width="3"/>
+<circle cx="-22" cy="-37" r="4" fill="#4CAF50" stroke="none" stroke-width="3"/>
+<path d="M-21 -5L-39 11 -21 27M21 -5L39 11 21 27" stroke="#1A2B4A" stroke-width="5" fill="none"/>
+<path d="M7 -10L-7 32" stroke="#E85A3C" stroke-width="6" fill="none"/>
+<path d="M42 22l6 43 9 -11 11 17 10 -7 -12 -16 14 -4Z" stroke="#1A2B4A" stroke-width="3" fill="#DCE9F3"/>
+</g>
+<text x="743" y="318" font-size="29" font-weight="700" fill="#1A2B4A" text-anchor="middle" letter-spacing="0">Team RAM</text>
+<text x="743" y="352" font-size="22" font-weight="400" fill="#395270" text-anchor="middle" letter-spacing="0">Build, review and</text>
+<text x="743" y="381" font-size="22" font-weight="400" fill="#395270" text-anchor="middle" letter-spacing="0">test software.</text>
+<rect x="0" y="414" width="900" height="119" rx="0" fill="#1A2B4A" stroke="none" stroke-width="3"/>
+<text x="40" y="457" font-size="23" font-weight="700" fill="#FFFFFF" text-anchor="start" letter-spacing="0">Your runtime</text>
+<text x="288" y="457" font-size="22" font-weight="400" fill="#FFFFFF" text-anchor="start" letter-spacing="0">Supplies the model, tools and permissions.</text>
+<path d="M40 474H860" stroke="#5B8DB8" stroke-width="1" fill="none"/>
+<text x="40" y="510" font-size="23" font-weight="700" fill="#FFFFFF" text-anchor="start" letter-spacing="0">Allura Memory</text>
+<text x="288" y="510" font-size="22" font-weight="400" fill="#FFFFFF" text-anchor="start" letter-spacing="0">Optional access to authorized project context.</text>
+</svg>
