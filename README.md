@@ -20,6 +20,8 @@ Allura is the sovereign memory layer for AI. This catalog adds workflows and spe
 
 Start with **Allura Cowork** for coordination, then add a team or task skill. For Hermes, use the native team plugin and separate memory provider linked below. Install current packages from `main`.
 
+[![Cowork coordinates handoffs, Durham develops brands and RAM builds software. The runtime supplies tools and permissions. Memory access is optional.](docs/images/allura-workflows.svg)](docs/images/allura-workflows.svg)
+
 | You want to… | Choose | Runtime |
 |---|---|---|
 | Plan work, get next steps, or hand off a task | [Allura Cowork](allura-cowork/README.md) | Claude, Codex |
