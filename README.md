@@ -43,7 +43,7 @@ Counts describe files in this repository, not agents currently installed or runn
 | Plugin | Version | Agents | Commands | Skills |
 |---|:---:|---:|---:|---:|
 | Allura Cowork | 0.4.1 | 1 | 4 | 2 |
-| Team Durham | 0.6.0 | 7 | 22 | 85 |
+| Team Durham | 0.7.0 | 7 | 22 | 86 |
 | Team RAM Coding | 0.6.3 | 10 | — | 10 |
 | Sakura Marginalia | 0.2.1 | — | 1 | 1 |
 | Hermes Allura Brain | 0.3.0 | — | 1 | — |
@@ -51,6 +51,8 @@ Counts describe files in this repository, not agents currently installed or runn
 | CorpLawyer Bot | 0.9.0 | — | — | 6 |
 | Team Durham App Audit | 1.0.1 | — | — | 1 |
 | Mortagate Cowork | 0.2.1 | — | — | 4 |
+
+Team Durham 0.7.0 adds [client campaigns](team-durham/skills/team-durham-campaign/SKILL.md). Run `$team-durham-campaign` with a client brief to plan seven stories across 14 posts, build free checks and prepare a private review. The optional YouMind prompt library installs separately.
 
 Team Durham 0.6.0 adds [hook and CTA preflight](team-durham/skills/hook-cta-preflight/SKILL.md) to its [marketing skills](team-durham/skills/team-durham/SKILL.md#marketing-foundations). Compare openings and calls to action, check delivery, and test draft messages privately before production.
 
