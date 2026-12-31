@@ -34,7 +34,7 @@
         "durham"
       ],
       "repository": "https://github.com/Allura-Ecosystem/team-durham.git",
-      "commit": "2e4a3c0269218e8c249e262c94d7beaf5146d6c2",
+      "commit": "fa4ae0dad876b4d607d628db6627bbf068595eed",
       "manifest": "export-manifest.json",
       "exporter": "scripts/export_catalog.py",
       "destination": "team-durham",
@@ -43,8 +43,8 @@
       "marketplaceAlias": "team-durham",
       "sourceManifestName": "team-durham",
       "sourcePackageName": "team-durham",
-      "packageVersion": "0.6.0",
-      "runtimeVersion": "0.6.0"
+      "packageVersion": "0.7.0",
+      "runtimeVersion": "0.7.0"
     },
     {
       "id": "mortagate-cowork",

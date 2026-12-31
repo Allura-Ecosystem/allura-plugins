@@ -2,12 +2,12 @@
   "files": [
     {
       "path": ".claude-plugin/plugin.json",
-      "sha256": "af63321b5e56bd51cd348c78fdaac85504a7caa566b2eb17d096fdf5fbfd80cf",
+      "sha256": "37c25b8b2ba431b28895a5013468b463a7d48b419ca3fd25b38f2017cb88a587",
       "size": 2424
     },
     {
       "path": ".codex-plugin/plugin.json",
-      "sha256": "4deb457c5c0c026500867a0a3df11515953c1a673902a891cf1fff93dde805e0",
+      "sha256": "482010c6658f4a4cdf8c6a649483289ef0ba1c32192c9a412d581c53d8df067d",
       "size": 1331
     },
     {
@@ -17,8 +17,8 @@
     },
     {
       "path": "CHANGELOG.md",
-      "sha256": "bdd9c514a1fc65a2423cab45cf1e3fb78c903565bb1564fbd01fa3e254ac2763",
-      "size": 4453
+      "sha256": "f4cbc199c9c47bb3f86706242015b3aa3b8bc4eae90f06ca87268f833e29c428",
+      "size": 4618
     },
     {
       "path": "CONTRIBUTING.md",
@@ -42,7 +42,7 @@
     },
     {
       "path": "SOURCE.json",
-      "sha256": "0951d4dbc393b85770dfe9e2f7f5556d87e9b5786575dc4deb14779b239cd337",
+      "sha256": "3c1a34a924663440e059e69164c6ae86a466af723e59ea5ddcf54964ccb1e90d",
       "size": 749
     },
     {
@@ -466,6 +466,11 @@
       "size": 5529
     },
     {
+      "path": "evals/client-campaign.md",
+      "sha256": "c7e2e39e0fa0b4e13914d78c4345bdd878d7ac24f9fd9cb7095dadac6ff5d05b",
+      "size": 971
+    },
+    {
       "path": "evals/harness-essentials.json",
       "sha256": "7ee2587e088378a5a62539c217c8b54798bda2c57e1191710fdc22c3f1af3a30",
       "size": 1028
@@ -497,7 +502,7 @@
     },
     {
       "path": "package.json",
-      "sha256": "a17db513e7423819e39ac6da915d54fa35f553fab7303bfd57e3669c285ea26c",
+      "sha256": "8e544f5f88a9e2025faf5724e3a7efa5ca220ab68bdd68f1d5c3266ddc9e92cb",
       "size": 1185
     },
     {
@@ -1602,8 +1607,8 @@
     },
     {
       "path": "skills/team-durham/SKILL.md",
-      "sha256": "932babb38dbfab3c2c2de4ec0cea6d04ba0fc5da7fdbf8a5b518e758c4ea2cb8",
-      "size": 9548
+      "sha256": "12aeb859de50e10c89b05cb8e7e64eef919350a8de9507c8c533b22d6998a863",
+      "size": 9728
     },
     {
       "path": "skills/team-durham-agent-router/SKILL.md",
@@ -1614,6 +1619,21 @@
       "path": "skills/team-durham-bmad/SKILL.md",
       "sha256": "b934baeec138891e86f34850532e41537f84b77c7ebd345be71334ee6712ee12",
       "size": 2139
+    },
+    {
+      "path": "skills/team-durham-campaign/SKILL.md",
+      "sha256": "ba032f37d233e3e9f63b06a2275be7009864952ae662e79d2e66013307f54e30",
+      "size": 5198
+    },
+    {
+      "path": "skills/team-durham-campaign/agents/openai.yaml",
+      "sha256": "c56c92a44c79542ec33bafdf8e4a906f95f334e2e3e2d306d81b6ab5a9168cf6",
+      "size": 240
+    },
+    {
+      "path": "skills/team-durham-campaign/scripts/calendar.py",
+      "sha256": "e334db6c1aa0e57142141dcd73431e5a318e3c11491871b80f3afe734deebad8",
+      "size": 588
     },
     {
       "path": "skills/trademark-screening/SKILL.md",
@@ -1630,5 +1650,5 @@
   "schemaVersion": 1,
   "sourceDirty": false,
   "sourceRepository": "https://github.com/Allura-Ecosystem/team-durham",
-  "sourceRevision": "2e4a3c0269218e8c249e262c94d7beaf5146d6c2"
+  "sourceRevision": "fa4ae0dad876b4d607d628db6627bbf068595eed"
 }
